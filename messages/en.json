@@ -1,0 +1,348 @@
+{
+  "nav": {
+    "flights": "Flights",
+    "stays": "Stays",
+    "destinations": "Destinations",
+    "experiences": "Experiences",
+    "events": "Events",
+    "concierge": "Concierge",
+    "miles": "Miles",
+    "requestOffer": "Request Offer"
+  },
+  "home": {
+    "badge": "Private Aviation",
+    "headline": "Beyond the Ordinary.",
+    "subline": "Private jets, exclusive estates, curated experiences. One platform. Zero compromises.",
+    "sectionBadge": "Curated Experiences",
+    "sectionHeadline": "Precision in every detail.",
+    "quote": "\"True luxury is not just where you go, but how the world moves around you.\"",
+    "fleetHeadline": "Our Global Fleet.",
+    "seeAll": "See all aircraft",
+    "requestInstant": "Request Instant Offer",
+    "membershipBadge": "Membership",
+    "membershipHeadline": "Earn Miles. Fly Further.",
+    "membershipSub": "Join AeroVoyage Elite and earn miles on every flight, stay and experience. Redeem for upgrades, transfers and exclusive access.",
+    "joinElite": "Join AeroVoyage Elite",
+    "viewMiles": "View Miles & Benefits",
+    "expCard1Title": "Exclusive Villas",
+    "expCard2Label": "Safari",
+    "fleetMidSize": "Mid-Size Jet",
+    "fleetLarge": "Large Jet",
+    "fleetUltra": "Ultra Long Range",
+    "trustVettedLabel": "Vetted Operators",
+    "trustVettedDesc": "Every operator is ARGUS or Wyvern rated.",
+    "trustGuaranteeLabel": "4-Hour Guarantee",
+    "trustGuaranteeDesc": "Aircraft ready within 4 hours worldwide.",
+    "trustServiceLabel": "White-Glove Service",
+    "trustServiceDesc": "Dedicated concierge 24/7.",
+    "trustFleetLabel": "8,500+ Aircraft",
+    "trustFleetDesc": "The largest private fleet network."
+  },
+  "search": {
+    "privateCharter": "Private Charter",
+    "oneWay": "One Way",
+    "roundTrip": "Round Trip",
+    "from": "From",
+    "to": "To",
+    "date": "Date",
+    "passengers": "Passengers",
+    "passenger": "Passenger",
+    "findAvailability": "Find Availability"
+  },
+  "fleet": {
+    "range": "Range",
+    "from": "From",
+    "perHour": "/hr"
+  },
+  "experiences": {
+    "badge": "Curated Experiences",
+    "headline": "The World, Exclusively Yours.",
+    "accommodation": "Accommodation",
+    "safaris": "Private Safaris",
+    "vipEvents": "VIP Events",
+    "exploreEstate": "Explore Estate",
+    "discover": "Discover",
+    "viewAll": "View All"
+  },
+  "flights": {
+    "badge": "Private Charter",
+    "headline": "Available Aircraft",
+    "passengers": "Passengers",
+    "speed": "Speed",
+    "range": "Range",
+    "from": "From",
+    "perHour": "/hr",
+    "request": "Request",
+    "all": "All"
+  },
+  "stays": {
+    "badge": "Exclusive Stays",
+    "headline": "Extraordinary Estates.",
+    "subline": "Handpicked private villas, islands, and palaces — each with dedicated staff and a personal concierge.",
+    "enquire": "Enquire",
+    "from": "From",
+    "bundleBadge": "Fly & Stay Bundle",
+    "bundleHeadline": "Arrive in the same style.",
+    "bundleSub": "Combine your private jet with any of our estates and save up to 15% — with seamless ground transfer included.",
+    "bundleCta": "Bundle & Request"
+  },
+  "experiencesPage": {
+    "badge": "Curated Experiences",
+    "headline": "The World, Exclusively Yours.",
+    "request": "Request",
+    "from": "From",
+    "days": "Days"
+  },
+  "events": {
+    "badge": "VIP Events",
+    "headline": "Events Worth Flying For.",
+    "reserve": "Reserve",
+    "from": "From",
+    "veryLimited": "Very Limited",
+    "limited": "Limited",
+    "available": "Available",
+    "invitationOnly": "Invitation Only"
+  },
+  "concierge": {
+    "badge": "White-Glove Service",
+    "headline": "Your Personal Concierge.",
+    "subline": "Tell us what you need. Our team will handle every detail — 24 hours a day, 7 days a week.",
+    "successTitle": "Request Received.",
+    "successSub": "Your concierge will reach out within 2 hours. For urgent requests, call us directly.",
+    "formTitle": "Request an Offer",
+    "formSub": "Fill in the details below and your dedicated concierge will prepare a bespoke proposal within 2 hours.",
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Phone / WhatsApp",
+    "serviceType": "Service Type",
+    "selectService": "Select a service…",
+    "originField": "From / Origin",
+    "destination": "To / Destination",
+    "preferredDate": "Preferred Date",
+    "passengersGuests": "Passengers / Guests",
+    "select": "Select…",
+    "budget": "Budget Range (Optional)",
+    "preferNotToSay": "Prefer not to say",
+    "notes": "Special Requests / Notes",
+    "notesPlaceholder": "Dietary requirements, catering preferences, ground transfers, security requirements…",
+    "disclaimer": "Your information is handled with absolute discretion. We never share client data.",
+    "send": "Send Request",
+    "services": {
+      "charter": "Private Charter Flight",
+      "stay": "Luxury Stay / Villa",
+      "experience": "Curated Experience",
+      "event": "VIP Event Access",
+      "transfer": "Private Transfer / Limousine",
+      "lounge": "Lounge & Terminal Access",
+      "bundle": "Multi-Service Bundle",
+      "other": "Other / Custom Request"
+    }
+  },
+  "membership": {
+    "badge": "AeroVoyage Elite",
+    "headline": "Earn Miles. Fly Further.",
+    "subline": "Every booking earns you AeroMiles. Redeem for upgrades, experiences, and exclusive privileges.",
+    "miles": "miles",
+    "year": "year",
+    "mostPopular": "MOST POPULAR",
+    "free": "Free",
+    "joinFree": "Join Free",
+    "upgradeElite": "Upgrade to Elite",
+    "applyPrestige": "Apply for Prestige",
+    "howTitle": "How It Works.",
+    "redeemTitle": "What You Can Redeem.",
+    "redeemSub": "AeroMiles convert into real, tangible rewards.",
+    "tiers": {
+      "voyager": {
+        "name": "Voyager",
+        "perks": [
+          "Earn 1 mile per €1 spent",
+          "Priority customer support",
+          "Exclusive member rates",
+          "Monthly newsletter & insights"
+        ]
+      },
+      "elite": {
+        "name": "Elite",
+        "perks": [
+          "Earn 1.5× miles on all bookings",
+          "Dedicated concierge manager",
+          "Free lounge access worldwide",
+          "Priority boarding & transfers",
+          "Birthday experience gift"
+        ]
+      },
+      "prestige": {
+        "name": "Prestige",
+        "perks": [
+          "Earn 2× miles on all bookings",
+          "Personal concierge on call 24/7",
+          "Unlimited lounge access",
+          "Free ground transfers",
+          "Annual mystery experience gift",
+          "Invitation to exclusive events"
+        ]
+      }
+    },
+    "howItWorks": [
+      {
+        "step": "01",
+        "title": "Book & Fly",
+        "desc": "Earn miles on every flight, stay, experience, or event booked through AeroVoyage."
+      },
+      {
+        "step": "02",
+        "title": "Accumulate",
+        "desc": "Track your miles in real time. Tier upgrades are automatic when you reach milestones."
+      },
+      {
+        "step": "03",
+        "title": "Redeem",
+        "desc": "Redeem miles for flight upgrades, free nights, exclusive events, or cash credit."
+      }
+    ],
+    "redeem": {
+      "upgrades": {
+        "label": "Flight Upgrades",
+        "desc": "Upgrade any charter to a larger aircraft class using miles."
+      },
+      "gifts": {
+        "label": "Exclusive Gifts",
+        "desc": "Redeem for bespoke gifts: fine watches, art pieces, and more."
+      },
+      "nights": {
+        "label": "Free Nights",
+        "desc": "One night in any of our partner estates — on us."
+      },
+      "events": {
+        "label": "Event Access",
+        "desc": "VIP entry to Paddock Clubs, galas, and fashion weeks."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "The world's most exclusive platform for private aviation, bespoke travel, and elite experiences.",
+    "requestConcierge": "Request a Concierge",
+    "copyright": "All rights reserved.",
+    "quote": "\"True luxury is not just where you go, but how the world moves around you.\"",
+    "services": "Services",
+    "company": "Company",
+    "support": "Support",
+    "links": {
+      "services": [
+        "Private Flights",
+        "Luxury Stays",
+        "Experiences",
+        "VIP Events",
+        "Concierge"
+      ],
+      "company": [
+        "About",
+        "Careers",
+        "Press",
+        "Partners"
+      ],
+      "support": [
+        "Help Center",
+        "Safety",
+        "Privacy Policy",
+        "Terms"
+      ]
+    }
+  },
+  "auth": {
+    "loginTab": "Sign In",
+    "registerTab": "Create Account",
+    "emailLabel": "Email Address",
+    "passwordLabel": "Password",
+    "confirmPasswordLabel": "Confirm Password",
+    "firstNameLabel": "First Name",
+    "lastNameLabel": "Last Name",
+    "phoneLabel": "Phone / WhatsApp (optional)",
+    "loginBtn": "Sign In",
+    "registerBtn": "Create Account",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already a member?",
+    "orContinue": "or continue with",
+    "welcomeBack": "Welcome back.",
+    "joinTitle": "Join AeroVoyage.",
+    "joinSub": "Create your account and start earning AeroMiles on every booking.",
+    "loginSub": "Sign in to access your miles, bookings and concierge.",
+    "agreeTo": "By creating an account you agree to our",
+    "termsLink": "Terms of Service",
+    "andText": "and",
+    "privacyLink": "Privacy Policy",
+    "namePlaceholder": "Alessandro",
+    "lastNamePlaceholder": "Ferrari",
+    "passwordPlaceholder": "••••••••",
+    "successTitle": "Welcome to AeroVoyage.",
+    "successSub": "Your account has been created. Redirecting to your dashboard…"
+  },
+  "dashboard": {
+    "greeting": "Welcome back",
+    "tab_overview": "Overview",
+    "tab_bookings": "Bookings",
+    "tab_cards": "Payment Cards",
+    "tab_settings": "Settings",
+    "milesBalance": "AeroMiles Balance",
+    "tierStatus": "Tier Status",
+    "nextTier": "to next tier",
+    "totalFlights": "Total Flights",
+    "totalSpend": "Total Spend",
+    "recentBookings": "Recent Bookings",
+    "noBookings": "No bookings yet.",
+    "bookNow": "Book a Flight",
+    "savedCards": "Saved Payment Cards",
+    "addCard": "Add Card",
+    "cardNumber": "Card Number",
+    "cardHolder": "Cardholder Name",
+    "expiry": "Expiry Date",
+    "cvv": "CVV",
+    "saveCard": "Save Card",
+    "cardAdded": "Card saved successfully.",
+    "removeCard": "Remove",
+    "personalInfo": "Personal Information",
+    "saveChanges": "Save Changes",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmNew": "Confirm New Password",
+    "updatePassword": "Update Password",
+    "logout": "Sign Out",
+    "deleteAccount": "Delete Account",
+    "deleteWarning": "This action cannot be undone.",
+    "tierVoyager": "Voyager",
+    "tierElite": "Elite",
+    "tierPrestige": "Prestige",
+    "earnMore": "Earn more miles",
+    "bookingStatus_confirmed": "Confirmed",
+    "bookingStatus_pending": "Pending",
+    "bookingStatus_completed": "Completed",
+    "redeem": "Redeem Miles",
+    "milesUntil": "miles until"
+  },
+  "conciergeUsp": {
+    "badge": "White-Glove Service",
+    "headline": "Your Personal Concierge.",
+    "sub": "One call. Every detail handled. Your dedicated travel director is available around the clock — before, during, and after every journey.",
+    "cta": "Request Concierge Service",
+    "ctaSecondary": "See all services",
+    "charterLabel": "Private Charter",
+    "charterDesc": "Access to 500+ operators. Availability confirmed within the hour.",
+    "hotelsLabel": "Hotels & Villas",
+    "hotelsDesc": "Suite upgrades, early check-in, and exclusive amenities arranged in advance.",
+    "transferLabel": "Ground Transfer",
+    "transferDesc": "Rolls-Royce, Maybach, or helicopter — door to tarmac, seamlessly.",
+    "diningLabel": "Dining & Reservations",
+    "diningDesc": "Michelin-starred tables and private chef experiences, reserved on your behalf.",
+    "eventsLabel": "Events & Access",
+    "eventsDesc": "Monaco paddock, Cannes, Wimbledon Royal Box — we secure what others cannot.",
+    "bespokeLabel": "Bespoke Requests",
+    "bespokeDesc": "Yacht charters, art acquisition, security detail — no request is too complex."
+  }
+}
